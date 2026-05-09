@@ -105,4 +105,15 @@ This project also enhanced practical skills in data analytics, dashboard design,
 
 # Output Screenshots
 
+<img width="945" height="733" alt="Image" src="https://github.com/user-attachments/assets/0cf39917-2883-4295-b1a6-c79fe8689b52" />
+
+
+<img width="962" height="743" alt="Image" src="https://github.com/user-attachments/assets/35f544f0-5a06-4650-8e34-f7741c076fb4" />
+
+
+<img width="963" height="750" alt="Image" src="https://github.com/user-attachments/assets/da5ea078-2725-4eb9-8764-a2ccd8306caa" />
+
+
+<img width="972" height="746" alt="Image" src="https://github.com/user-attachments/assets/602b15b3-af66-482d-a51f-c6c2358b8fe1" />
+
 
